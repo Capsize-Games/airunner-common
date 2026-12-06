@@ -62,7 +62,7 @@ def test_base_install_excludes_shield_but_legacy_extra_keeps_pin() -> None:
     assert isinstance(extras, dict)
     assert extras["legacy-shield"] == ["facehuggershield==1.0.0"]
     assert constants["FACEHUGGERSHIELD_REQUIREMENT"] == "facehuggershield==1.0.0"
-    assert metadata["version"] == "6.1.8"
+    assert metadata["version"] == "6.1.9"
     package_metadata = ast.parse(
         (ROOT / "airunner_common" / "package_metadata.py").read_text(
             encoding="utf-8"

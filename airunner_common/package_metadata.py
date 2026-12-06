@@ -25,7 +25,7 @@ from pathlib import Path
 # "airunner-common~=6.1" -- a version series break would need every one
 # of those pins bumped in lockstep, defeating the point of extracting an
 # independently-versioned foundation package in the first place.
-VERSION = "6.1.8"
+VERSION = "6.1.9"
 
 # Optional compatibility pin for consumers that explicitly request the
 # legacy-shield extra. Common runtime code does not import or activate it.
